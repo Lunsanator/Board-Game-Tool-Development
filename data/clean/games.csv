@@ -1,0 +1,28 @@
+game_id,title,publisher_id,studio,owner_id,min_players,max_players,min_minutes,max_minutes,min_age,multi_session,cost,purchase_date,setup_complexity,has_expansions,bgg_rating,base_game_id
+1,The River,1,,1,2,4,30,45,8,0,39.99,,Mid,,,
+2,Slay the Spire,2,Mega Crit,2,1,4,60,90,12,1,114.99,,Mid,,,
+3,Final Strike,3,,2,2,4,45,45,13,0,39.99,,Low,,,
+4,Mistborn,4,Brotherwise Games,1,1,4,30,60,13,0,49.99,,Low,1,,
+5,Origin Story,5,,1,1,4,45,45,14,0,30.00,,Low,,,
+6,Tesseract,6,,1,1,4,60,60,14,0,54.99,,Mid,,,
+7,Kinfire Chronicles - Night fall,7,,1,1,4,45,60,14,1,179.99,,Mid,1,,
+8,Kinfire Chronicles - Upgrade Kit,7,,1,2,4,45,61,14,1,119.99,,,,,7
+9,Libertalia - Winds of Galecrest,5,,1,1,6,45,60,14,0,60.00,,Mid,,,
+10,Kinfire Council,7,,1,2,6,90,120,14,0,63.99,,High,1,,
+11,Kinfire Council - Winds of Change,7,,1,3,6,90,121,14,0,39.99,,High,,,10
+12,Kinfire Council - Upgrade Kit,7,,1,3,6,90,121,14,0,54.99,,High,,,10
+13,Kinfire Delve - Callous Lab,7,,1,1,2,60,60,14,0,26.49,,Low,,,
+14,Kinfire Delve - Vainglory's Grotto,7,,1,2,2,61,61,14,0,26.49,,Low,,,
+15,Kinfire Delve - Scorns Stockade,7,,1,,,62,62,14,0,26.49,,Low,,,
+16,Fort,8,,1,2,4,20,40,10,0,30.00,,Low,,,
+17,Azul,9,,1,2,4,30,45,8,0,31.99,,Low,,,
+18,Monsters and Meeples,10,,2,2,4,45,60,14,0,29.99,,Mid,1,,
+19,Kapow,11,,2,2,2,20,20,12,0,44.94,,Low,1,,
+20,Sky Team - Prepare for Landing,12,,1,2,2,20,20,12,1,32.99,,Mid,1,,
+21,Sky Team Turbulence,12,,1,2,2,20,20,12,1,14.99,,Mid,,,20
+22,Super Boss Monster,13,,1,1,4,30,30,13,0,39.95,,Mid,,,
+23,Defenders of the Wild,14,,1,1,4,60,120,14,0,54.95,,Mid,1,,
+24,Lord of the Rings - Fate of the Fellowship,15,Middlearth Enterprises,1,1,5,60,120,14,1,79.99,,High,,,
+25,Skate Summer,16,,1,2,5,45,60,14,0,29.99,,Mid,,,
+26,Flamecraft,,,1,,,,,,,50.49,,Mid,1,,
+27,Boss Monster,13,,1,1,4,30,30,13,0,24.47,,Low,1,,

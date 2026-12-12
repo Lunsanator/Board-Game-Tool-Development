@@ -1,0 +1,14 @@
+table,record,field,original_value,issue,what_the_script_did
+games,Kinfire Delve - Scorns Stockade,player_count,3 to 2,Minimum players is larger than maximum players,Left min_players and max_players empty. Fix in the spreadsheet or type the right values.
+games,Kinfire Chronicles - Upgrade Kit,play_time,45-61,Looks like 45-60 plus 1. Possibly a placeholder.,Kept as typed (45 to 61).
+games,Kinfire Council - Winds of Change,play_time,90-121,Looks like 90-120 plus 1. Possibly a placeholder.,Kept as typed (90 to 121).
+games,Kinfire Council - Upgrade Kit,play_time,90-121,Looks like 90-120 plus 1. Possibly a placeholder.,Kept as typed (90 to 121).
+games,Kinfire Delve - Vainglory's Grotto,play_time,61,"Callous Lab is 60, this is 61, the next is 62. Possibly a placeholder.",Kept as typed.
+games,Kinfire Delve - Scorns Stockade,play_time,62,"Callous Lab is 60, this is 61, the next is 62. Possibly a placeholder.",Kept as typed.
+games,Flamecraft,"publisher, players, time, age, multi_session",(blank),Almost every field is empty.,Loaded with empty values (NULL).
+games,Kinfire Council - Upgrade Kit,designers,(blank),No designer listed.,No row created in game_designers.
+games,Azul / Sky Team - Prepare for Landing / Sky Team Turbulence,game_types,(blank),No game type listed.,No rows created in game_type_links.
+games,Kinfire Chronicles - Night fall,title,Kinfire Cronicles- Night fall,"Fixed 'Cronicles' but is it 'Night fall', 'Nightfall' or 'Night's Fall'?",Kept 'Night fall'.
+games,Kapow,game_types,Dice Builder,'Dice Builder' is not in the official list.,"Mapped to the closest type, 'Dice'. Change TYPE_FIXES if you disagree."
+game_types,Role Playing / Strategy / Tower Battler,name,(not in Gamy Type sheet),Used by games or players but missing from the official list.,Added to game_types.
+designers,"Jjeamey Stagmaier, Sebastion Pauchon, Pete Wissingel",name,as typed,Possible misspellings of real names.,Left as typed. Check the box or BoardGameGeek.

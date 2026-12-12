@@ -1,0 +1,11 @@
+player_id,style_id,preference
+1,1,like
+1,2,like
+2,1,like
+2,2,like
+3,2,like
+3,1,dislike
+4,1,like
+4,2,like
+5,1,like
+5,2,like
